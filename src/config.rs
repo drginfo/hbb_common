@@ -113,8 +113,10 @@ const CHARS: &[char] = &[
     'm', 'n', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z',
 ];
 
-pub const RENDEZVOUS_SERVERS: &[&str] = &["rs-ny.rustdesk.com"];
-pub const RS_PUB_KEY: &str = "OeVuKk5nlHiXp+APNn0Y3pC1Iwpwn44JGqrQCsWqmBw=";
+// DRGinfo: constantes herdadas do upstream apontam para a infraestrutura DRGinfo.
+// Nenhum caminho do cliente usa o servidor publico do RustDesk nem a chave oficial dele.
+pub const RENDEZVOUS_SERVERS: &[&str] = &["drgvps.drginfo.com.br"];
+pub const RS_PUB_KEY: &str = "2Rm++xgYmpHzELoyqD0WfbZU6Zp5XASuhiRaLJPEOVc=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;
